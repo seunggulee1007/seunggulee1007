@@ -107,11 +107,11 @@ Java / Kotlin / Spring 기반으로 서비스를 만들며, **대규모 시스�
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- <a href="https://leesg107.tistory.com/219">폴더 없이 시작하고, 언어 서버를 앱에 넣고: 새로 넣은 것들 | ReviewGate 개발기 19편</a> · 2026-12-01
+- <a href="https://leesg107.tistory.com/218">Windows 화면을 처음 봤다: 기기 없이 화면을 찍고, 흐름을 따라 64건을 고친 이야기 | ReviewGate 개발기 18편</a> · 2026-12-01
 - <a href="https://leesg107.tistory.com/217">리뷰 앱이 IDE와 터미널을 닮아 갈 때: 새로 넣은 것들 | ReviewGate 개발기 17편</a> · 2026-11-25
 - <a href="https://leesg107.tistory.com/216">수락도 안 했는데 계속 고치고 있었다: 리뷰 관문 다시 조이기 | ReviewGate 개발기 16편</a> · 2026-11-25
-- <a href="https://leesg107.tistory.com/215">git이 없어도, PR 댓글도, 코드 따라가기도: 리뷰 앱에 새로 넣은 것들 | ReviewGate 개발기 15편</a> · 2026-11-23
-- <a href="https://leesg107.tistory.com/214">기능은 그대로, 보이는 건 절반으로: 산만함과 불편함 걷어 내기 | ReviewGate 개발기 14편</a> · 2026-11-23
-- <a href="https://leesg107.tistory.com/207">진짜 Claude Code를 앱 안에 띄웠더니: 터미널 채팅 개편기 | ReviewGate 개발기 13편</a> · 2026-11-20<!-- BLOG-POST-LIST:END -->
+- <a href="https://leesg107.tistory.com/215">git이 없어도, PR 댓글도, 코드 따라가기도: 리뷰 앱에 새로 넣은 것들 | ReviewGate 개발기 15편</a> · 2026-11-23<!-- BLOG-POST-LIST:END -->
 
 ---
 
