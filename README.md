@@ -107,11 +107,11 @@ Java / Kotlin / Spring 기반으로 서비스를 만들며, **대규모 시스�
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- <a href="https://leesg107.tistory.com/225">늘 보이는 폴더 트리: 좁은 창에서 자리를 나눠 쓰는 법 | ReviewGate 개발기 25편</a> · 2026-12-21
 - <a href="https://leesg107.tistory.com/224">이 줄은 누가 고쳤나: 리뷰 앱에 편집기를 넣었더니 | ReviewGate 개발기 24편</a> · 2026-12-18
 - <a href="https://leesg107.tistory.com/223">크래시 보고서에 내 코드가 한 줄도 없었다: 반 포인트 흔들림과 꺼진 앱의 뒷정리 | ReviewGate 개발기 23편</a> · 2026-12-18
 - <a href="https://leesg107.tistory.com/222">맞는 해설과 읽히는 해설은 달랐다: diff 옆에 설명을 붙이기까지 | ReviewGate 개발기 22편</a> · 2026-12-18
-- <a href="https://leesg107.tistory.com/221">기능 하나가 부른 사고 세 번: 이슈 번호로 시작을 다시 만든 이야기 | ReviewGate 개발기 21편</a> · 2026-12-10
-- <a href="https://leesg107.tistory.com/220">정해 둔 답 말고 진짜로 끝까지: 숨어 있던 35건과 상자처럼 보이던 diff | ReviewGate 개발기 20편</a> · 2026-12-10<!-- BLOG-POST-LIST:END -->
+- <a href="https://leesg107.tistory.com/221">기능 하나가 부른 사고 세 번: 이슈 번호로 시작을 다시 만든 이야기 | ReviewGate 개발기 21편</a> · 2026-12-10<!-- BLOG-POST-LIST:END -->
 
 ---
 
