@@ -107,11 +107,11 @@ Java / Kotlin / Spring 기반으로 서비스를 만들며, **대규모 시스�
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- <a href="https://leesg107.tistory.com/225">늘 보이는 폴더 트리: 좁은 창에서 자리를 나눠 쓰는 법 | ReviewGate 개발기 25편</a> · 2026-12-21
-- <a href="https://leesg107.tistory.com/224">이 줄은 누가 고쳤나: 리뷰 앱에 편집기를 넣었더니 | ReviewGate 개발기 24편</a> · 2026-12-18
-- <a href="https://leesg107.tistory.com/223">크래시 보고서에 내 코드가 한 줄도 없었다: 반 포인트 흔들림과 꺼진 앱의 뒷정리 | ReviewGate 개발기 23편</a> · 2026-12-18
-- <a href="https://leesg107.tistory.com/222">맞는 해설과 읽히는 해설은 달랐다: diff 옆에 설명을 붙이기까지 | ReviewGate 개발기 22편</a> · 2026-12-18
-- <a href="https://leesg107.tistory.com/221">기능 하나가 부른 사고 세 번: 이슈 번호로 시작을 다시 만든 이야기 | ReviewGate 개발기 21편</a> · 2026-12-10<!-- BLOG-POST-LIST:END -->
+- <a href="https://leesg107.tistory.com/231">맥미니 자동 배포와 앱 업데이트, 그리고 시리즈를 마치며 [couple-talk 개발기 6편]</a> · 2026-12-22
+- <a href="https://leesg107.tistory.com/230">1MB 그림이 1GB가 되는 캐릭터 팩, 받은 파일을 믿지 않기 [couple-talk 개발기 5편]</a> · 2026-12-22
+- <a href="https://leesg107.tistory.com/229">바탕화면을 걷는 캐릭터: 작은 투명 창과 여러 모니터 [couple-talk 개발기 4편]</a> · 2026-12-22
+- <a href="https://leesg107.tistory.com/228">비밀번호만으로는 부족했다: PC에 저장한 비밀키 지키기 [couple-talk 개발기 3편]</a> · 2026-12-22
+- <a href="https://leesg107.tistory.com/227">서버가 내용을 모르는 채팅, 코드 하나로 방에 들어가기 [couple-talk 개발기 2편]</a> · 2026-12-22<!-- BLOG-POST-LIST:END -->
 
 ---
 
