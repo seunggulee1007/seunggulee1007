@@ -107,11 +107,11 @@ Java / Kotlin / Spring 기반으로 서비스를 만들며, **대규모 시스�
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- <a href="https://leesg107.tistory.com/234">[선착순 티켓팅] 번외: 아홉 달 만에 켠 프로젝트가 남의 Redis에 붙을 뻔했어요</a> · 2026-12-31
+- <a href="https://leesg107.tistory.com/233">ESLint에는 허락을 한 번 더 받아요: 프로젝트의 린트를 편집기에 붙이며 | ReviewGate 개발기 27편</a> · 2026-12-31
+- <a href="https://leesg107.tistory.com/232">편집기에 빨간 밑줄이 생기기까지: 언어 서버와 프로젝트의 빌드를 빌려 쓰는 법 | ReviewGate 개발기 26편</a> · 2026-12-31
 - <a href="https://leesg107.tistory.com/231">맥미니 자동 배포와 앱 업데이트, 그리고 시리즈를 마치며 [couple-talk 개발기 6편]</a> · 2026-12-22
-- <a href="https://leesg107.tistory.com/230">1MB 그림이 1GB가 되는 캐릭터 팩, 받은 파일을 믿지 않기 [couple-talk 개발기 5편]</a> · 2026-12-22
-- <a href="https://leesg107.tistory.com/229">바탕화면을 걷는 캐릭터: 작은 투명 창과 여러 모니터 [couple-talk 개발기 4편]</a> · 2026-12-22
-- <a href="https://leesg107.tistory.com/228">비밀번호만으로는 부족했다: PC에 저장한 비밀키 지키기 [couple-talk 개발기 3편]</a> · 2026-12-22
-- <a href="https://leesg107.tistory.com/227">서버가 내용을 모르는 채팅, 코드 하나로 방에 들어가기 [couple-talk 개발기 2편]</a> · 2026-12-22<!-- BLOG-POST-LIST:END -->
+- <a href="https://leesg107.tistory.com/230">1MB 그림이 1GB가 되는 캐릭터 팩, 받은 파일을 믿지 않기 [couple-talk 개발기 5편]</a> · 2026-12-22<!-- BLOG-POST-LIST:END -->
 
 ---
 
